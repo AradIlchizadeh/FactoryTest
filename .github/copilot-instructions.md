@@ -1,0 +1,3 @@
+- Scaffold a Next.js + TypeScript + Tailwind + Framer Motion website for an RTL Persian industrial spare parts company.
+- Include homepage, category pages, product listings, and an admin dashboard skeleton.
+- Ensure the app compiles and provide run instructions in README.
